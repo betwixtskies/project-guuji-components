@@ -1,7 +1,7 @@
 # project-guuji-components
 
 > [!WARNING]
-> Users are advised to use fully-established dedicated applications/software for file hosting instead.
+> Users are advised to use fully-established dedicated applications/software for file hosting outside LAN/home use instead.
 
 Official download hub for optional **Project Guuji** (the Yae Miko-inspired foobar2000 terminal skin) components, PowerShell helpers, and packages.
 
