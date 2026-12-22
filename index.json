@@ -3,16 +3,60 @@
     "version":  1,
     "packages":  [
                      {
-                         "name":  "yemk-api-common",
+                         "name":  "yemk-api",
                          "version":  "1.0.0",
                          "type":  "ps1",
-                         "description":  "shared helpers for lib\\yemk (common.ps1)",
-                         "source":  "https://github.com/betwixtskies/letestyyy/blob/main/yemk-api/common.ps1",
+                         "description":  "yemk package yemk-api",
+                         "source":  "https://github.com/betwixtskies/letestyyy/tree/main/yemk-api",
                          "files":  [
+                                       {
+                                           "path":  "api.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-api/api.ps1",
+                                           "sha256":  "9393fddab66cbf29e77d8a1092bf27c3e1f9cbc6286c6fc4d5191c5f061836cd"
+                                       },
                                        {
                                            "path":  "common.ps1",
                                            "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-api/common.ps1",
                                            "sha256":  "2e2b81baef4b53c3cd32d571d2a79236284645da9dbd6e9c83f41217ad4ffa17"
+                                       }
+                                   ]
+                     },
+                     {
+                         "name":  "yemk-ps-helpers",
+                         "version":  "1.0.0",
+                         "type":  "ps1",
+                         "description":  "yemk package yemk-ps-helpers",
+                         "source":  "https://github.com/betwixtskies/letestyyy/tree/main/yemk-ps-helpers",
+                         "files":  [
+                                       {
+                                           "path":  "api-call.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/api-call.ps1",
+                                           "sha256":  "80c0da34ed01e091e262a468ac614ef04b6b0c93ecfaa5584658a10ac91f98f0"
+                                       },
+                                       {
+                                           "path":  "art1-gif.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/art1-gif.ps1",
+                                           "sha256":  "2445d154252cbd0741593eca20d48563b76a6f56f83c929ac42ff9694ded9bd9"
+                                       },
+                                       {
+                                           "path":  "art-scrape.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/art-scrape.ps1",
+                                           "sha256":  "43c71309e3cc7ceb8ba4d9bc83a129762522a19508532f878b22d4f5b0cd2eb9"
+                                       },
+                                       {
+                                           "path":  "bio-fetch.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/bio-fetch.ps1",
+                                           "sha256":  "9289f074873e62cacdfb722d46b6e5e04d368be04b08f66fd799795c0124817d"
+                                       },
+                                       {
+                                           "path":  "lrc-fetch.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/lrc-fetch.ps1",
+                                           "sha256":  "ff4d4d9e0b1c1ab984d18f95dbcc088fd84be7de5a37992d106785695ffbd5a2"
+                                       },
+                                       {
+                                           "path":  "upnp.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-ps-helpers/upnp.ps1",
+                                           "sha256":  "27c22993bb42a9c4d5f935c7e73ececa443b8e44c82289cf88b0c8209a87e066"
                                        }
                                    ]
                      }
