@@ -1,8 +1,13 @@
 # project-guuji-components
 
+> [!WARNING]
+> Users are advised to use fully-established dedicated applications/software for file hosting instead.
+
 Official download hub for optional **Project Guuji** (the Yae Miko-inspired foobar2000 terminal skin) components, PowerShell helpers, and packages.
 
-> **Note:** This repository does not host **Project Guuji** itself; only its optional add-on components, files, extras, and the `index.json` package manifest.
+> [!NOTE]
+> This repository does not host **Project Guuji** itself; only its optional add-on components, files, extras, and the `index.json` package manifest.
+
 
 ## Included Components
 
