@@ -1,3 +1,4 @@
+#define NTDDI_VERSION NTDDI_WIN10_RS5
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
 #define _WIN32_WINNT 0x0A00
@@ -10,7 +11,7 @@
 #include <string>
 #include <utility>
 #include <vector>
-
+// kinda fixed it, yay
 static std::wstring gDir;
 static HANDLE gOutRead = nullptr;
 
@@ -295,11 +296,7 @@ static std::vector<wchar_t> BuildEnvBlock(const std::vector<std::wstring>& overr
 
     std::vector<wchar_t> block;
     for (size_t i = 0; i < vars.size(); ++i) {
-        if (!vars[i].first.empty() && vars[i].first[0] == L'=') {
-            block.insert(block.end(), vars[i].first.begin(), vars[i].first.end());
-            block.push_back(L'\0');
-            continue;
-        }
+        if (vars[i].first.empty() || vars[i].first[0] == L'=') continue;
         std::wstring line = vars[i].first + L"=" + vars[i].second;
         block.insert(block.end(), line.begin(), line.end());
         block.push_back(L'\0');
