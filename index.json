@@ -1,0 +1,20 @@
+{
+    "format":  "yemk-pkg-index",
+    "version":  1,
+    "packages":  [
+                     {
+                         "name":  "yemk-api-common",
+                         "version":  "1.0.0",
+                         "type":  "ps1",
+                         "description":  "shared helpers for lib\\yemk (common.ps1)",
+                         "source":  "https://github.com/betwixtskies/letestyyy/blob/main/yemk-api/common.ps1",
+                         "files":  [
+                                       {
+                                           "path":  "common.ps1",
+                                           "url":  "https://raw.githubusercontent.com/betwixtskies/letestyyy/main/yemk-api/common.ps1",
+                                           "sha256":  "2e2b81baef4b53c3cd32d571d2a79236284645da9dbd6e9c83f41217ad4ffa17"
+                                       }
+                                   ]
+                     }
+                 ]
+}
