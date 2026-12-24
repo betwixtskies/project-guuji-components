@@ -87,6 +87,20 @@
 						            "sha256": "1286d21a7122e7a3974306b8ca00d0b88b5650bf446882666e6962eba7bdb7c4"
 						        }
 						    ]
-						}
+						},
+						{
+				    "name": "rbfetch",
+				    "version": "1.0.0",
+				    "type": "exe",
+				    "description": "radio-browser data fetcher for foobar2000",
+				    "source": "https://github.com/betwixtskies/project-guuji-components/releases/tag/v1.0.0",
+				    "files": [
+				        {
+				            "path": "rbfetch.exe",
+				            "url": "https://github.com/betwixtskies/project-guuji-components/releases/download/v1.0.0/rbfetch.exe",
+				            "sha256": "e4cdb5385ae77e741f3b3a70764941a6bfa7c7555008de77c84acfdf0fd22fba"
+				        }
+				    ]
+				}
                  ]
 }
